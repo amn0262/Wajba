@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>وجبة (Wajba) — مرجع المطبخ السوري الأصيل</title>
+    <meta
+      name="description"
+      content="مرجع شامل لوصفات المطبخ السوري الأصيل، يضم أشهى المأكولات والحلويات والمشروبات مع مقادير دقيقة وخطوات تحضير تفاعلية."
+    />
+    <meta property="og:title" content="وجبة (Wajba) — مرجع المطبخ السوري الأصيل" />
+    <meta
+      property="og:description"
+      content="مرجع شامل لوصفات المطبخ السوري الأصيل، يضم أشهى المأكولات والحلويات والمشروبات."
+    />
+    <meta property="og:type" content="website" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: '#f7f5f1',
+              surface: '#ffffff',
+              subtle: '#efece6',
+              ink: {
+                DEFAULT: '#1a1916',
+                secondary: '#58544c',
+                muted: '#78736a',
+              },
+              sumac: {
+                DEFAULT: '#8b2635',
+                hover: '#6e1c28',
+                soft: '#f6edee',
+              },
+              olive: {
+                DEFAULT: '#304133',
+                soft: '#edf1ed',
+              },
+            },
+            fontFamily: {
+              sans: ['Cairo', 'system-ui', 'sans-serif'],
+              amiri: ['Amiri', 'Georgia', 'serif'],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body class="bg-canvas text-ink antialiased selection:bg-sumac/15 selection:text-sumac">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
